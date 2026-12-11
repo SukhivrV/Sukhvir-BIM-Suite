@@ -1,4 +1,4 @@
-# sukhvirtools
+# Sukhvir BIM Suite
 Developed by Sukhvir Verma - All Rights Reserved
 
 This plug-in has been developed for enhancing productivity, improving workflow 
