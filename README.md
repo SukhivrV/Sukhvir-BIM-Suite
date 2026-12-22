@@ -25,3 +25,4 @@ commercial use of the plug-in or its source code is prohibited without prior
 written permission from the developer.
 
 (c) 2026 Sukhvir Verma. All Rights Reserved.
+
