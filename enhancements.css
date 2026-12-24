@@ -22,8 +22,8 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 .tool-num-card:hover{transform:translateY(-4px);border-color:var(--border-strong);box-shadow:var(--shadow)}
 .tool-num-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
 .tool-num-icon img{width:28px;height:28px;object-fit:contain}
-.tool-num-badge{position:absolute;top:1.5rem;right:1.5rem;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:.7rem;font-weight:800;display:flex;align-items:center;justify-content:center}
-.tool-num-card h3{font-size:1rem;margin-bottom:.4rem;padding-right:1.75rem}
+
+.tool-num-card h3{font-size:1rem;margin-bottom:.4rem}
 .tool-num-card p{font-size:.85rem;color:var(--text-muted);margin:0}
 .tool-num-card.c1 .tool-num-icon,.tool-num-card.c8 .tool-num-icon,.tool-num-card.c11 .tool-num-icon{background:#dbeafe}
 .tool-num-card.c2 .tool-num-icon,.tool-num-card.c5 .tool-num-icon,.tool-num-card.c10 .tool-num-icon{background:#ede9fe}
@@ -49,7 +49,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 .explore-features-text h3{font-size:1.6rem;font-weight:800;margin:0 0 .5rem}
 .explore-features-text p{color:var(--text-muted);margin:0 0 1.25rem}
 @media (max-width:900px){.tool-num-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.tool-num-grid{grid-template-columns:1fr}.tool-num-badge{top:1.25rem;right:1.25rem}.explore-features-cta{text-align:left}}
+@media (max-width:640px){.tool-num-grid{grid-template-columns:1fr}.explore-features-cta{text-align:left}}
 .content-container .section-title{display:block;text-align:center}
 
 #how-it-works,#contact{padding-top:3rem}
