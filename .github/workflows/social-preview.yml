@@ -66,7 +66,7 @@ jobs:
           draw.text((333, 260), 'Structural BIM automation for Revit', font=font(32, True), fill='#2563eb')
           draw.text((333, 330), '23 productivity tools across seven focused ribbon panels', font=font(28), fill='#5877a8')
           draw.rounded_rectangle((333, 405, 920, 462), radius=28, fill='#eaf3ff')
-          draw.text((360, 417), 'Revit 2025+  •  23 tools  •  pyRevit extension', font=font(22, True), fill='#1769e8')
+          draw.text((360, 417), 'Revit 2023+  •  23 tools  •  pyRevit extension', font=font(22, True), fill='#1769e8')
           draw.text((333, 510), 'Numbering, model modification, pile checks, sheets and schedules.', font=font(22), fill='#64748b')
 
           canvas.save('og-image.png', 'PNG', optimize=True)
